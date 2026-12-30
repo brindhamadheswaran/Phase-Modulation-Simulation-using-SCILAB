@@ -117,3 +117,6 @@ plot(t,ePM);
 **RESULT:**
 
 Thus, the Phase modulation is successfully done and the output is experimentally verified.
+MARKS SPLITUP
+<img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/24cb01a8-272f-48a0-a574-c7b140516e73" />
+
