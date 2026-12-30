@@ -74,7 +74,7 @@ Verify the generated waveform using Tabulation and Model Waveform
 
 **MODEL GRAPH:**
 
-<img width="550" height="596" alt="image" src="https://github.com/user-attachments/assets/1fb5b08b-7be2-484c-bfa0-65e8f77aa1a9" />
+<img width="1600" height="1282" alt="image" src="https://github.com/user-attachments/assets/f4705440-fd4d-4fce-9d7f-b157dadbb9ff" />
 
 
 
@@ -104,26 +104,15 @@ plot(t,ePM);
 
 **OUTPUT WAVEFORM:**
 
-<img width="1365" height="677" alt="Screenshot 2026-11-02 215131" src="https://github.com/user-attachments/assets/2207a100-e825-451a-abcd-e9360ac3bcdf" />
-
+<img width="1600" height="1282" alt="image" src="https://github.com/user-attachments/assets/c240010b-cbaa-4591-a940-b03f39e0d06c" />
 
 
 
 **TABULATION:**
-
-<img width="3406" height="2002" alt="IMG_20261102_191955_edit_140133076303616 jpg" src="https://github.com/user-attachments/assets/2d51984a-1ce9-4c16-9870-c83c9a70e00f" />
-
-
+<img width="1280" height="687" alt="image" src="https://github.com/user-attachments/assets/924c430c-250c-443b-943a-90db892df452" />
 
 **CALCULATION:**
-
-<img width="2736" height="1024" alt="IMG_20261102_215732_edit_142381959325148 jpg" src="https://github.com/user-attachments/assets/e445ab5f-5bd0-4dfc-89c1-9a22205520ee" />
-
-
-<img width="2439" height="3240" alt="IMG_20261102_215728_edit_142395208343375 jpg" src="https://github.com/user-attachments/assets/0cc91063-7087-4863-997a-ff15192f906a" />
-
-
-
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/3beb5718-e4ed-4497-8c33-abe2e0541cd7" />
 
 **RESULT:**
 
